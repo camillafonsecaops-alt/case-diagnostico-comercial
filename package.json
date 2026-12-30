@@ -1,0 +1,14 @@
+{
+  "name": "case-diagnostico-comercial",
+  "version": "1.0.0",
+  "description": "Diagnóstico comercial de uma agência fictícia: do funil às ações, com dados fictícios",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dados": "node src/gerar-dados.js",
+    "diagnostico": "node src/relatorio.js",
+    "graficos": "node src/graficos.js",
+    "test": "node --test testes/diagnostico.test.js"
+  }
+}

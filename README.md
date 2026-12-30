@@ -1,83 +1,87 @@
-# Diagnóstico comercial: do funil às ações
+# Diagnóstico comercial: o que mexer primeiro e quanto vale
 
-> Case de processo seletivo, refeito para portfólio. A Sales é uma empresa fictícia. A base, os valores e os materiais originais não estão aqui, porque pertencem à empresa que aplicou o desafio. **Todos os números deste repositório são fictícios, gerados por código.** Código de demonstração escrito com apoio de IA a partir das regras e do método que aplico.
+> Case de processo seletivo, refeito para portfólio. A Sales é uma empresa fictícia. A base, os valores e os materiais originais não estão aqui, porque pertencem à empresa que aplicou o desafio. **Todos os números deste repositório são fictícios, gerados por código.** Código escrito com apoio de IA a partir das regras e do método que aplico.
 
-## Problema
+## A decisão em um minuto
 
-A Sales, uma agência de marketing digital, organizou o processo comercial e tem seis meses de vendas e reuniões registradas. Os sócios querem saber três coisas: quem compra, o que trava e por onde começar.
+A Sales vende serviços de marketing e tem seis meses de vendas e reuniões registradas. Os sócios perguntam por onde começar.
 
-## O que foi entregue no case
+**Recomendação: antes de comprar mais tráfego, registrar por que a venda se perde.**
 
-| Entrega | Conteúdo |
-|---|---|
-| Painel em planilha | 12 gráficos com quatro filtros: estratégia, segmento, pré-vendedor e canal |
-| Estratégia | Cinco perguntas ao sócio, resposta simulada e a ação que nasce de cada uma |
-| Outbound | Cadência de seis contatos em dez dias úteis, com mensagens e caminho por resposta |
-| Apresentação | Seis páginas, do contexto à decisão |
+- Cada ponto de conversão vale **R$ 73 mil** em seis meses. É mais do que qualquer outra alavanca sozinha.
+- **354 reuniões** aconteceram e não viraram venda. Nenhuma tem o motivo anotado.
+- Enquanto o registro começa, dá para agir na **carteira**: R$ 45 mil estimados, sem gastar com mídia.
 
-Este repositório traz o método, as regras de cálculo testadas e os roteiros.
+![Quanto vale cada alavanca](imagens/alavancas.svg)
 
-## Como a análise conta a história
+| Quando | O que fazer | Como saber se funcionou |
+|---|---|---|
+| Semanas 1 e 2 | Resultado e motivo obrigatórios ao fim de cada reunião | 90% das reuniões com motivo registrado |
+| Semanas 2 a 6 | Oferecer o premium às contas da carteira que ainda não têm | Premium em 25% das vendas da carteira (hoje, 19%) |
+| Semana 6 | Ler os motivos e escolher uma causa para atacar | Conversão do mês contra o ponto de partida, 13% |
+| Depois disso | Decidir sobre o tráfego, já sabendo por que a mudança de março derrubou o volume | Custo por venda, não por lead |
 
-```mermaid
-flowchart LR
-  A[Quem compra] --> B[De onde vem a venda]
-  B --> C[Onde dá para vender mais]
-  C --> D[Quem vende]
-  D --> E[O que trava]
-  E --> F{A base explica o motivo?}
-  F -- Sim --> G[Ação]
-  F -- Não --> H[Pergunta ao sócio] --> G
-```
+## Por que não começar pelo tráfego, se ele aparece na frente
 
-![Quem compra](imagens/quem-compra.svg)
+O tráfego está em primeiro entre as três alavancas (R$ 54 mil contra R$ 45 mil da carteira), mas a diferença é pequena para o tamanho da base. Refiz a conta 5.000 vezes, sorteando as vendas de novo: **em 33% delas, a carteira passa à frente.**
 
-![O que trava](imagens/o-que-trava.svg)
+Quando a conta não separa duas opções, decido por custo e risco. A carteira não pede verba e já conhece a empresa. O tráfego pede investimento, e ninguém sabe ainda o que causou a queda.
+
+## Até onde dá para confiar
 
 ![Conversão por fonte](imagens/conversao.svg)
 
-## Decisões de desenho
+"Tráfego converte mais que outbound" seria uma leitura apressada: 12% e 11% são o mesmo resultado com esta quantidade de reuniões. A recuperação parece melhor, mas são 12 vendas. Vale investigar, não vale apostar a meta nela.
 
-- **Lacuna vira pergunta, não conclusão.** A base mostra que a reunião não virou venda, mas não diz por quê. Inventar o motivo levaria à ação errada.
-- **Falta e conversão são contas separadas.** Falta se mede sobre reuniões agendadas. Conversão, sobre realizadas. Misturar as duas esconde onde está o problema.
-- **Percentual sempre com o número ao lado.** 25% de 48 reuniões pede uma leitura diferente de 11% de 210.
-- **Mês parcial fica fora da comparação.** Incluir um mês incompleto exageraria a queda.
-- **Termo sem definição não vira categoria.** "Recuperação" pode ser ex-cliente ou negociação que parou. Sem definição, não entra como cliente novo.
-- **Cor tem função.** Azul para resultado, vermelho para atenção e cinza para comparação.
+## Como a IA entra: ela sugere, o código confere
 
-## Estrutura
+O vendedor escreve a anotação do jeito dele. A IA sugere o motivo da perda e copia o trecho que prova. O CRM só recebe o que o código encontra no texto.
 
-| Pasta | O que tem |
+```mermaid
+flowchart LR
+  A[Reunião sem venda] --> B[Anotação do vendedor]
+  B --> C[IA sugere motivo e trecho]
+  C --> D{O trecho existe na anotação?}
+  D -- Sim --> E[(Motivo gravado no negócio)]
+  D -- Não --> F[Fila de revisão]
+  E --> G[Amostra semanal conferida por uma pessoa]
+```
+
+- **Não uso a "confiança" que o modelo declara.** Exijo uma prova que dá para verificar.
+- **"Não sei" é resposta válida.** Sem motivo claro, vai para revisão em vez de virar "preço".
+- **Conheço o furo.** No exemplo R7, o trecho existe e o motivo está errado: o cliente disse que o preço estava dentro do esperado, e a IA marcou preço. A conferência automática não pega isso. Por isso existe a amostra semanal.
+
+O código está pronto para a ação de código personalizado do HubSpot: [`hubspot/motivo-da-perda.cjs`](hubspot/motivo-da-perda.cjs). Propriedades, workflow e critérios para ligar: [`docs/hubspot.md`](docs/hubspot.md).
+
+## O que foi do case e o que acrescentei
+
+| Entregue no case | Acrescentado aqui |
 |---|---|
-| [`src/diagnostico.js`](src/diagnostico.js) | Regras de cálculo, em funções puras |
-| [`src/gerar-dados.js`](src/gerar-dados.js) | Gerador da base fictícia, com semente fixa |
-| [`src/graficos.js`](src/graficos.js) | Gráficos em SVG, sem dependências |
-| [`testes/`](testes/diagnostico.test.js) | Testes das regras e da consistência da base |
-| [`docs/metodo.md`](docs/metodo.md) | Passo a passo e regras de cálculo |
-| [`docs/perguntas-e-acoes.md`](docs/perguntas-e-acoes.md) | Perguntas ao sócio e ações |
-| [`docs/cadencia-outbound.md`](docs/cadencia-outbound.md) | Cadência, mensagens e respostas |
+| Painel com filtros, estratégia, cadência de outbound e apresentação | Valor de cada alavanca com a mesma régua |
+| Regras de cálculo e tratamento das lacunas da base | Teste de firmeza da ordem e faixa de confiança |
+| [Perguntas ao sócio e ações](docs/perguntas-e-acoes.md), [cadência de outbound](docs/cadencia-outbound.md) | Leitura do motivo da perda por IA e desenho no HubSpot |
 
 ## Executar
 
 Precisa de Node.js 20 ou mais novo. Não há dependências para instalar.
 
 ```bash
-npm run dados        # gera a base fictícia
-npm run diagnostico  # mostra as análises no terminal
+npm run diagnostico  # as análises e a priorização, no terminal
+npm run avaliar-ia   # o que a conferência grava, barra e deixa passar
 npm run graficos     # grava os SVG em imagens/
-npm test             # roda os testes
+npm test             # 14 testes, sem acesso à internet
 ```
 
-## Como levar para a operação
-
-1. Combinar com o time um campo obrigatório de resultado e outro de motivo ao fim de cada reunião.
-2. Ler vendas e reuniões direto do sistema usado pela empresa, em vez de planilha manual.
-3. Rodar o diagnóstico todo mês e comparar com o ponto de partida.
-4. Medir o que mudou para o cliente depois da compra, para gerar cases e corrigir a oferta.
+| Onde | O que tem |
+|---|---|
+| [`src/decisao.js`](src/decisao.js) | Alavancas, valor do ponto de conversão, faixa de 95% e sorteios |
+| [`src/diagnostico.js`](src/diagnostico.js) | Funil, participação, ticket médio e lacunas |
+| [`hubspot/`](hubspot/motivo-da-perda.cjs) | Ação de workflow, com tratamento de erro |
+| [`docs/metodo.md`](docs/metodo.md) | Regras de cálculo e premissas |
 
 ## Limites
 
-- A análise mostra onde a venda para, não a causa.
-- Diferença entre vendedores pode vir da carteira que cada um recebe, não só da habilidade.
-- Com poucas vendas por grupo, o percentual oscila muito. Serve para priorizar a conversa, não para dar veredito.
-- As respostas do sócio e as metas são hipóteses a validar.
+- As alavancas supõem fechar um terço da distância até uma referência da própria empresa. É uma régua para comparar, não uma previsão.
+- As estimativas são de receita. A base não tem margem nem custo de mídia.
+- Um ponto de conversão mostra quanto vale descobrir a causa. Não garante que o ponto virá.
+- As respostas da IA no exemplo são simuladas, para testar a conferência. Não medem o acerto de nenhum modelo, e a ação ainda não rodou em um portal real.

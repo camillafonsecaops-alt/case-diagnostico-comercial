@@ -31,7 +31,24 @@ O número do exemplo vem da base fictícia deste repositório.
 
 Cada ação nasce de uma pergunta e tem um ponto de partida para medir. Se a resposta do sócio mudar, a ação muda junto.
 
-## 5. Apresentar
+## 5. Dar valor às opções
+
+Todas as alavancas usam a mesma régua: fechar um terço da distância até um nível que a própria empresa já atingiu.
+
+| Alavanca | Referência | Conta |
+|---|---|---|
+| Volume do tráfego | Média mensal de janeiro e fevereiro | Reuniões recuperadas × comparecimento × receita por reunião realizada |
+| Premium para a carteira | Participação média do premium na empresa | Vendas da carteira que passariam a premium × diferença de ticket médio |
+| Reduzir faltas do tráfego | Taxa de falta do outbound | Reuniões salvas × receita por reunião realizada |
+
+O ponto de conversão fica fora dessa régua de propósito. Não há referência interna justa: recuperação fala com quem já conhece a empresa, outbound fala com quem nunca ouviu falar. Por isso ele aparece como valor de um ponto, não como meta.
+
+## 6. Testar se a ordem se sustenta
+
+- **Sorteios:** as vendas são sorteadas de novo, com repetição, 5.000 vezes. Se a primeira colocada muda com frequência, a ordem não é firme e a decisão usa outro critério. As reuniões ficam fixas, então a incerteza real é maior que a mostrada.
+- **Faixa de 95% (Wilson):** mostra onde o percentual real pode estar. Duas faixas muito sobrepostas não sustentam um ranking.
+
+## 7. Apresentar
 
 - Um título que diz a conclusão, não o assunto.
 - Rótulo de dados em toda barra, legenda de cor e ordem da maior para a menor.

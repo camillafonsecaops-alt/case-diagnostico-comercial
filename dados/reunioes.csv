@@ -1,0 +1,19 @@
+fonte;mes;agendadas;realizadas;faltas;sem_registro
+Outbound;Jan;40;34;6;0
+Outbound;Fev;42;35;7;0
+Outbound;Mar;38;33;5;0
+Outbound;Abr;45;38;7;0
+Outbound;Mai;41;35;6;0
+Outbound;Jun;44;35;6;3
+Tráfego pago;Jan;50;35;15;0
+Tráfego pago;Fev;48;35;13;0
+Tráfego pago;Mar;30;23;7;0
+Tráfego pago;Abr;28;21;7;0
+Tráfego pago;Mai;27;20;7;0
+Tráfego pago;Jun;26;16;7;3
+Recuperação;Jan;9;8;1;0
+Recuperação;Fev;10;9;1;0
+Recuperação;Mar;8;7;1;0
+Recuperação;Abr;11;10;1;0
+Recuperação;Mai;10;9;1;0
+Recuperação;Jun;9;5;1;3

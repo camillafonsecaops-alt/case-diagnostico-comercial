@@ -1,0 +1,101 @@
+id;fonte;perfil;vendedor;canal;premium;valor;ciclo_dias
+V001;Outbound;Prestador de serviço;Vendedor A;Ligação;sim;33700;16
+V002;Outbound;Comércio local;Vendedor A;;não;4400;7
+V003;Outbound;Prestador de serviço;Vendedor C;E-mail;não;13000;5
+V004;Outbound;Prestador de serviço;Vendedor D;E-mail;sim;29500;17
+V005;Outbound;Prestador de serviço;Vendedor A;Ligação;não;5900;26
+V006;Outbound;Prestador de serviço;Vendedor A;;não;4600;5
+V007;Outbound;Prestador de serviço;Vendedor A;WhatsApp;sim;29300;16
+V008;Outbound;Prestador de serviço;Vendedor C;WhatsApp;sim;30700;20
+V009;Outbound;Outros;Vendedor D;WhatsApp;não;4800;3
+V010;Outbound;Consultoria;Vendedor E;WhatsApp;sim;38000;18
+V011;Outbound;Comércio local;Vendedor A;WhatsApp;não;5000;28
+V012;Outbound;Prestador de serviço;Vendedor A;WhatsApp;sim;35000;14
+V013;Outbound;Prestador de serviço;Vendedor C;E-mail;sim;32400;30
+V014;Outbound;Prestador de serviço;Vendedor E;Ligação;não;6700;22
+V015;Outbound;Prestador de serviço;Vendedor F;WhatsApp;não;7000;3
+V016;Outbound;Prestador de serviço;Vendedor C;WhatsApp;sim;34300;19
+V017;Outbound;Consultoria;Vendedor C;Ligação;sim;32600;23
+V018;Outbound;Consultoria;Vendedor E;Ligação;não;12900;18
+V019;Outbound;Consultoria;Vendedor B;Ligação;não;8200;10
+V020;Outbound;Outros;Vendedor F;E-mail;não;6900;21
+V021;Outbound;Comércio local;Vendedor B;;não;9300;9
+V022;Outbound;Outros;Vendedor B;WhatsApp;sim;34900;6
+V023;Outbound;Prestador de serviço;Vendedor B;;sim;34700;11
+V024;Outbound;Prestador de serviço;Vendedor D;WhatsApp;sim;35000;9
+V025;Tráfego pago;Comércio local;Vendedor A;Ligação;não;9800;28
+V026;Tráfego pago;Prestador de serviço;Vendedor B;WhatsApp;não;4900;5
+V027;Tráfego pago;Consultoria;Vendedor B;WhatsApp;sim;35500;8
+V028;Tráfego pago;Prestador de serviço;Vendedor F;;não;8500;18
+V029;Tráfego pago;Prestador de serviço;Vendedor B;;não;8500;9
+V030;Tráfego pago;Comércio local;Vendedor B;WhatsApp;não;8100;8
+V031;Tráfego pago;Comércio local;Vendedor D;E-mail;sim;29600;19
+V032;Tráfego pago;Prestador de serviço;Vendedor A;WhatsApp;não;10800;26
+V033;Tráfego pago;Prestador de serviço;Vendedor E;WhatsApp;não;9500;2
+V034;Tráfego pago;Consultoria;Vendedor B;WhatsApp;não;10000;6
+V035;Tráfego pago;Prestador de serviço;Vendedor E;E-mail;sim;27100;3
+V036;Tráfego pago;Prestador de serviço;Vendedor B;;não;10400;30
+V037;Tráfego pago;Outros;Vendedor B;Ligação;não;6600;11
+V038;Tráfego pago;Prestador de serviço;Vendedor F;WhatsApp;sim;37200;17
+V039;Tráfego pago;Prestador de serviço;Vendedor E;Ligação;não;7000;26
+V040;Tráfego pago;Prestador de serviço;Vendedor A;;sim;36500;29
+V041;Tráfego pago;Prestador de serviço;Vendedor C;Ligação;não;10600;19
+V042;Tráfego pago;Prestador de serviço;Vendedor A;WhatsApp;não;4300;31
+V043;Recuperação;Prestador de serviço;Vendedor D;WhatsApp;não;11000;24
+V044;Recuperação;Comércio local;Vendedor B;WhatsApp;sim;33600;13
+V045;Recuperação;Comércio local;Vendedor C;Ligação;não;10300;28
+V046;Recuperação;Prestador de serviço;Vendedor F;;sim;29700;24
+V047;Recuperação;Prestador de serviço;Vendedor A;Ligação;sim;27300;12
+V048;Recuperação;Prestador de serviço;Vendedor F;Ligação;não;6200;25
+V049;Recuperação;Consultoria;Vendedor C;WhatsApp;não;4400;2
+V050;Recuperação;Comércio local;Vendedor A;;sim;27400;23
+V051;Recuperação;Prestador de serviço;Vendedor C;WhatsApp;não;12600;14
+V052;Recuperação;Prestador de serviço;Vendedor D;E-mail;não;4300;29
+V053;Recuperação;Comércio local;Vendedor C;WhatsApp;não;4600;24
+V054;Recuperação;Prestador de serviço;Vendedor A;WhatsApp;sim;30200;8
+V055;Carteira;Outros;Vendedor B;Ligação;sim;37500;28
+V056;Carteira;Outros;Vendedor A;WhatsApp;não;5600;15
+V057;Carteira;Prestador de serviço;Vendedor C;Ligação;não;7400;4
+V058;Carteira;Prestador de serviço;Vendedor F;Ligação;não;12600;18
+V059;Carteira;Prestador de serviço;Vendedor A;WhatsApp;não;5600;4
+V060;Carteira;Prestador de serviço;Vendedor C;Ligação;sim;35900;9
+V061;Carteira;Consultoria;Vendedor A;WhatsApp;não;7900;19
+V062;Carteira;Prestador de serviço;Vendedor F;Ligação;não;11700;2
+V063;Carteira;Outros;Vendedor B;Ligação;não;8100;19
+V064;Carteira;Prestador de serviço;Vendedor D;WhatsApp;não;5800;4
+V065;Carteira;Prestador de serviço;Vendedor B;WhatsApp;sim;37300;23
+V066;Carteira;Comércio local;Vendedor B;WhatsApp;sim;33100;25
+V067;Carteira;Prestador de serviço;Vendedor B;WhatsApp;não;4700;8
+V068;Carteira;Prestador de serviço;Vendedor E;WhatsApp;sim;37200;5
+V069;Carteira;Prestador de serviço;Vendedor A;E-mail;não;8900;4
+V070;Carteira;Prestador de serviço;Vendedor A;WhatsApp;não;7700;30
+V071;Carteira;Prestador de serviço;Vendedor C;WhatsApp;não;6600;17
+V072;Carteira;Prestador de serviço;Vendedor A;WhatsApp;não;12300;12
+V073;Carteira;Outros;Vendedor A;WhatsApp;não;8600;27
+V074;Carteira;Outros;Vendedor B;WhatsApp;não;8500;21
+V075;Carteira;Prestador de serviço;Vendedor C;WhatsApp;não;7000;11
+V076;Carteira;Consultoria;Vendedor A;;sim;28300;24
+V077;Carteira;Outros;Vendedor E;E-mail;não;12200;11
+V078;Carteira;Consultoria;Vendedor A;;não;9400;17
+V079;Carteira;Consultoria;Vendedor E;WhatsApp;não;5000;19
+V080;Carteira;Consultoria;Vendedor E;WhatsApp;não;11500;10
+V081;Carteira;Outros;Vendedor A;WhatsApp;não;5100;12
+V082;Carteira;Comércio local;Vendedor C;WhatsApp;não;11100;23
+V083;Carteira;Outros;Vendedor A;WhatsApp;não;6400;14
+V084;Carteira;Comércio local;Vendedor B;;não;12700;31
+V085;Carteira;Consultoria;Vendedor B;;não;5400;23
+V086;Carteira;Prestador de serviço;Vendedor D;WhatsApp;sim;28100;7
+V087;Carteira;Prestador de serviço;Vendedor C;WhatsApp;não;12600;18
+V088;Carteira;Prestador de serviço;Vendedor A;WhatsApp;não;11400;12
+V089;Carteira;Prestador de serviço;Vendedor A;;não;6700;2
+V090;Carteira;Consultoria;Vendedor B;Ligação;não;10900;11
+V091;Indicação;Prestador de serviço;Vendedor B;WhatsApp;sim;27400;2
+V092;Indicação;Prestador de serviço;Vendedor B;Ligação;não;11500;6
+V093;Indicação;Prestador de serviço;Vendedor A;E-mail;sim;32000;27
+V094;Indicação;Prestador de serviço;Vendedor D;;sim;30700;22
+V095;Indicação;Prestador de serviço;Vendedor A;Ligação;sim;30000;11
+V096;Indicação;Consultoria;Vendedor C;Ligação;não;11500;16
+V097;Indicação;Prestador de serviço;Vendedor E;WhatsApp;não;6200;6
+V098;Indicação;Prestador de serviço;Vendedor B;Ligação;sim;33300;18
+V099;Indicação;Prestador de serviço;Vendedor B;WhatsApp;sim;28800;21
+V100;Indicação;Consultoria;Vendedor F;WhatsApp;não;6500;2

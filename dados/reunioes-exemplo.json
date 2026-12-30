@@ -1,0 +1,10 @@
+[
+  { "id": "R1", "certo": "preco", "anotacoes": "Gostou da proposta e do cronograma. Falou que o valor ficou acima do que separou para o ano e pediu para retomar com um pacote menor.", "resposta": { "motivo": "preco", "trecho": "o valor ficou acima do que separou para o ano" } },
+  { "id": "R2", "certo": "sem_decisor", "anotacoes": "Conversa boa com a coordenadora. Ela explicou que quem aprova contrato é a sócia, que não participou e não sabia da reunião.", "resposta": { "motivo": "sem_decisor", "trecho": "quem aprova contrato é a sócia" } },
+  { "id": "R3", "certo": "sem_motivo_claro", "anotacoes": "Apresentei os serviços, tirou dúvidas sobre prazo e disse que ia pensar. Ficou de dar retorno e não respondeu mais.", "resposta": { "motivo": "preco", "trecho": "achou o investimento alto" } },
+  { "id": "R4", "certo": "concorrente", "anotacoes": "Já trabalha com outra agência há dois anos e renovou o contrato no mês passado. Está satisfeito com o atendimento de lá.", "resposta": { "motivo": "concorrente", "trecho": "renovou o contrato no mês passado" } },
+  { "id": "R5", "certo": "momento", "anotacoes": "Está de mudança de endereço e só quer mexer no marketing depois de março. Pediu para chamar de novo em abril.", "resposta": { "motivo": "momento", "trecho": "só quer mexer no marketing depois de março" } },
+  { "id": "R6", "certo": "sem_motivo_claro", "anotacoes": "Reunião rápida, caiu a conexão duas vezes. Combinamos de remarcar e o cliente não confirmou nova data.", "resposta": { "motivo": "sem_motivo_claro", "trecho": "" } },
+  { "id": "R7", "certo": "sem_decisor", "anotacoes": "Disse que o preço está dentro do esperado, mas precisa que o irmão, que também é sócio, concorde antes de seguir.", "resposta": { "motivo": "preco", "trecho": "o preço está dentro do esperado" } },
+  { "id": "R8", "certo": "sem_necessidade", "anotacoes": "A agenda dele está cheia até o fim do semestre só com indicação. Falou que hoje não precisa de mais clientes.", "resposta": { "motivo": "sem_necessidade", "trecho": "hoje não precisa de mais clientes" } }
+]

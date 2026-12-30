@@ -58,9 +58,9 @@ const lista = [
   ...alavancas(vendas, reunioes).map((x) => ({ ...x, cor: CINZA })),
 ].sort((a, b) => b.receita - a.receita);
 writeFileSync('imagens/alavancas.svg', barras({
-  titulo: 'Um ponto de conversão vale mais que qualquer alavanca',
-  apoio: 'Receita estimada em seis meses, mesma régua para todas. Dados fictícios.',
-  legenda: [[AZUL, 'Depende de saber por que se perde'], [CINZA, 'Dá para agir com a base atual']],
+  titulo: 'Vale descobrir por que a venda se perde',
+  apoio: 'Receita estimada em seis meses. Cinza: fechar um terço da distância até a referência. Dados fictícios.',
+  legenda: [[AZUL, 'Referência: valor de um ponto'], [CINZA, 'Alavancas, com a mesma régua']],
   itens: lista.map((x) => ({ nome: x.nome, valor: x.receita, rotulo: mil(x.receita), cor: x.cor })),
 }));
 

@@ -30,4 +30,4 @@ console.table(alavancas(vendas, reunioes).map((x) => ({ alavanca: x.nome, receit
 console.log(`Cada ponto de conversão vale ${reais(valorDoPonto(vendas, reunioes))}.`);
 const f = firmezaDaOrdem(vendas, reunioes);
 console.log('Em 5.000 sorteios, quem fica em primeiro entre as alavancas:', Object.fromEntries(Object.entries(f.primeiros).map(([n, q]) => [n, cem(q)])));
-console.log(`O ponto de conversão vale mais que a melhor alavanca em ${cem(f.pontoVence)} deles.`);
+console.log(`Um ponto de conversão supera a primeira alavanca, na régua de um terço, em ${cem(f.pontoVence)} deles.`);

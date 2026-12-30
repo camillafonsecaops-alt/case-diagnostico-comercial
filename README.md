@@ -8,11 +8,13 @@ A Sales vende serviços de marketing e tem seis meses de vendas e reuniões regi
 
 **Recomendação: antes de comprar mais tráfego, registrar por que a venda se perde.**
 
-- Cada ponto de conversão vale **R$ 73 mil** em seis meses. É mais do que qualquer outra alavanca sozinha.
+- Cada ponto a mais de conversão vale cerca de **R$ 73 mil** em seis meses, e ninguém sabe o que faria a conversão subir. Descobrir isso custa um campo obrigatório, não verba.
 - **354 reuniões** aconteceram e não viraram venda. Nenhuma tem o motivo anotado.
 - Enquanto o registro começa, dá para agir na **carteira**: R$ 45 mil estimados, sem gastar com mídia.
 
 ![Quanto vale cada alavanca](imagens/alavancas.svg)
+
+**Como ler:** as barras cinza usam a mesma régua, fechar um terço da distância até um nível que a empresa já atingiu. A azul mostra quanto vale um ponto e serve de referência, não de disputa. Fechando 45% da distância em vez de um terço, o tráfego empataria com um ponto de conversão. A recomendação não depende dessa comparação: ela se apoia no custo baixo do registro e na falta de resposta para 354 reuniões.
 
 | Quando | O que fazer | Como saber se funcionou |
 |---|---|---|
@@ -31,7 +33,7 @@ Quando a conta não separa duas opções, decido por custo e risco. A carteira n
 
 ![Conversão por fonte](imagens/conversao.svg)
 
-"Tráfego converte mais que outbound" seria uma leitura apressada: 12% e 11% são o mesmo resultado com esta quantidade de reuniões. A recuperação parece melhor, mas são 12 vendas. Vale investigar, não vale apostar a meta nela.
+"Tráfego converte mais que outbound" seria uma leitura apressada. A diferença observada é de 0,6 ponto, e com esta quantidade de reuniões ela pode estar entre 6 pontos a menos e 7 a mais. A base não permite dizer qual converte melhor. A recuperação parece melhor, mas são 12 vendas. Vale investigar, não vale apostar a meta nela.
 
 ## Como a IA entra: ela sugere, o código confere
 
@@ -82,6 +84,7 @@ npm test             # 14 testes, sem acesso à internet
 ## Limites
 
 - As alavancas supõem fechar um terço da distância até uma referência da própria empresa. É uma régua para comparar, não uma previsão.
+- O valor do ponto supõe que as vendas a mais teriam o mesmo ticket médio das atuais.
 - As estimativas são de receita. A base não tem margem nem custo de mídia.
 - Um ponto de conversão mostra quanto vale descobrir a causa. Não garante que o ponto virá.
 - As respostas da IA no exemplo são simuladas, para testar a conferência. Não medem o acerto de nenhum modelo, e a ação ainda não rodou em um portal real.
